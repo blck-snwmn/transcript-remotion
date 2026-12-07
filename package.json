@@ -27,7 +27,7 @@
   "dependencies": {
     "@google/genai": "2.31.0",
     "@remotion/captions": "4.0.547",
-    "@remotion/cli": "4.0.547",
+    "@remotion/cli": "4.0.548",
     "@remotion/media": "4.0.547",
     "@types/react": "19.3.3",
     "mediabunny": "1.66.5",
